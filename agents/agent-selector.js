@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Intelligent Agent Selector
+ * Intelligent Agent Selector - by test
  * 智能代理选择器 - 基于需求自动匹配合适的专业代理
  */
 
@@ -74,7 +74,7 @@ class AgentSelector {
             const reqContent = await fs.readFile(reqPath, 'utf-8');
             analysisResult.requirements = this.analyzeRequirements(reqContent);
 
-            // 读取design.md  
+            // 读取design.md
             const designPath = path.join(kirosPath, 'design.md');
             const designContent = await fs.readFile(designPath, 'utf-8');
             analysisResult.design = this.analyzeDesign(designContent);
@@ -871,4 +871,4 @@ if (require.main === module) {
     main().catch(console.error);
 }
 
-module.exports = AgentSelector; 
+module.exports = AgentSelector;
