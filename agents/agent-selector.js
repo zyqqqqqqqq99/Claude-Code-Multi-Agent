@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Intelligent Agent Selector - by test by YF
+ * Intelligent Agent Selector - by YF
  * 智能代理选择器 - 基于需求自动匹配合适的专业代理
  */
 
